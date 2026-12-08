@@ -1,20 +1,42 @@
-function Navbar() {
-  return (
-    <nav className="navbar">
-      <a href="#home" className="logo">
-        Kritika<span>.</span>
-      </a>
-      <div className="nav-links">
-        <a href="#about">About me</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contacts</a>
-      </div>
+import { NavLink } from "react-router-dom";
 
-      <a href="#contact" className="nav-button">
-        Let's Connect ↗
-      </a>
-    </nav>
+function Navbar() {
+  const links = [
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+    { name: "Skills", path: "/skills" },
+    { name: "Projects", path: "/projects" },
+    { name: "Experience", path: "/experience" },
+  ];
+
+  return (
+    <header className="navbar-wrapper">
+      <nav className="navbar">
+        <NavLink to="/" className="nav-logo">
+          Kritika<span>.</span>
+        </NavLink>
+
+        <div className="nav-links">
+          {links.map((link) => (
+            <NavLink
+              key={link.path}
+              to={link.path}
+              end={link.path === "/"}
+              className={({ isActive }) =>
+                isActive ? "nav-link active" : "nav-link"
+              }
+            >
+              {link.name}
+            </NavLink>
+          ))}
+        </div>
+
+        <NavLink to="/contact" className="nav-contact">
+          Let's Talk <span>↗</span>
+        </NavLink>
+      </nav>
+    </header>
   );
 }
+
 export default Navbar;
