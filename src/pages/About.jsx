@@ -1,10 +1,12 @@
 import { Link } from "react-router-dom";
+import "../styles/About.css";
 
 function About() {
   return (
     <section className="about-page">
       <div className="about-container">
-        <div className="about-heading">
+        {/* INTRO */}
+        <header className="about-heading">
           <span className="about-eyebrow">A LITTLE INTRODUCTION</span>
 
           <h1>
@@ -13,14 +15,23 @@ function About() {
             <em>code & creativity.</em>
           </h1>
 
-          <p className="about-subtitle">
-            Getting to know the person behind the projects.
-          </p>
-        </div>
+          <div className="about-intro-bottom">
+            <p className="about-subtitle">
+              Getting to know the person behind the projects.
+            </p>
 
+            <span className="about-heading-mark">✳</span>
+          </div>
+        </header>
+
+        {/* MAIN CONTENT */}
         <div className="about-main">
+          {/* MY STORY */}
           <div className="about-story">
-            <span className="about-number">01 / MY STORY</span>
+            <div className="about-story-top">
+              <span className="about-number">01 / MY STORY</span>
+              <span className="about-story-decoration">✦</span>
+            </div>
 
             <h2>
               A curious mind with
@@ -29,7 +40,7 @@ function About() {
             </h2>
 
             <p>
-              I'm Kritika, a Computer Science student who enjoys exploring the
+              I'm Prerana, a Computer Science student who enjoys exploring the
               connection between technology, creativity and the digital world.
             </p>
 
@@ -51,28 +62,43 @@ function About() {
             </Link>
           </div>
 
-          <div className="about-highlight glass-card">
-            <span className="highlight-symbol">✦</span>
+          {/* PERSONAL PHILOSOPHY */}
+          <div className="about-visual">
+            <div className="about-orbit orbit-one"></div>
+            <div className="about-orbit orbit-two"></div>
 
-            <span className="highlight-label">MY PERSONAL PHILOSOPHY</span>
+            <div className="about-highlight">
+              <span className="highlight-symbol">✳</span>
 
-            <h2>
-              Stay curious.
-              <br />
-              Keep creating.
-              <br />
-              <em>Never stop growing.</em>
-            </h2>
+              <span className="highlight-label">A THOUGHT I LIVE BY</span>
 
-            <div className="highlight-line"></div>
+              <h2>
+                Stay curious.
+                <br />
+                Keep creating.
+                <br />
+                <em>Never stop growing.</em>
+              </h2>
 
-            <p>
-              Every new skill, every challenge and every project is another
-              opportunity to become better.
-            </p>
+              <p>
+                Every new skill, every challenge and every project is another
+                opportunity to become better.
+              </p>
+
+              <span className="highlight-signature">— A work in progress</span>
+            </div>
+
+            <div className="about-floating-note">
+              <span className="floating-note-icon">✦</span>
+              <div>
+                <span className="floating-note-label">ALWAYS EXPLORING</span>
+                <p>Learning something new</p>
+              </div>
+            </div>
           </div>
         </div>
 
+        {/* FOOTER NOTE */}
         <div className="about-bottom">
           <span>01 — ABOUT</span>
           <span>AN ONGOING JOURNEY ✦</span>

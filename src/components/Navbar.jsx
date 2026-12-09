@@ -13,7 +13,7 @@ function Navbar() {
     <header className="navbar-wrapper">
       <nav className="navbar">
         <NavLink to="/" className="nav-logo">
-          Kritika<span>.</span>
+          Kritika
         </NavLink>
 
         <div className="nav-links">
