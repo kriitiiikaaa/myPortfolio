@@ -1,5 +1,3 @@
-/* HOME PAGE — LAVENDER & SAGE THEME */
-
 /* HERO SECTION */
 
 .home-hero {
@@ -28,13 +26,13 @@
   animation: heroFadeUp 0.9s ease both;
 }
 
-.eyebrow,
+/* .eyebrow,
 .section-kicker {
   color: var(--lavender-dark);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 2px;
-}
+} */
 
 .hello-sparkle {
   color: var(--sage-dark);
@@ -100,8 +98,7 @@
   font-size: 17px;
 }
 
-.secondary-button,
-.underlined-link {
+.secondary-button {
   display: inline-block;
   color: var(--charcoal);
   font-size: 12px;
@@ -112,16 +109,15 @@
   transition: color 0.3s ease;
 }
 
-.secondary-button:hover,
-.underlined-link:hover {
+.secondary-button:hover {
   color: var(--lavender-dark);
 }
 
-.underlined-link span {
+/* .underlined-link span {
   margin-left: 5px;
-}
+} */
 
-.hero-bottom-note {
+/* .hero-bottom-note {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -142,7 +138,7 @@
 
 .note-divider {
   color: var(--lavender-dark);
-}
+} */
 
 /* HERO IMAGE COMPOSITION */
 
@@ -270,7 +266,7 @@
   align-items: center;
   gap: 10px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 16px;
   letter-spacing: 2px;
 }
 
@@ -280,9 +276,7 @@
   background: var(--sage-dark);
 }
 
-/* ========================================
-   SHARED SECTION STYLES
-======================================== */
+/* SHARED SECTION STYLES */
 
 .home-section {
   width: 86%;
@@ -291,9 +285,7 @@
   padding: 95px 0;
 }
 
-/* ========================================
-   ABOUT PREVIEW
-======================================== */
+/* ABOUT PREVIEW */
 
 .home-about {
   position: relative;
@@ -310,6 +302,13 @@
 .about-heading-block {
   position: relative;
   padding: 20px 0;
+}
+
+.section-kicker {
+  color: var(--lavender-dark);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
 
 .home-about h2,
@@ -368,7 +367,7 @@
   display: block;
   margin-bottom: 22px;
   color: var(--sage-dark);
-  font-size: 11px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 2px;
 }
@@ -398,8 +397,6 @@
   color: var(--lavender-dark);
   gap: 18px;
 }
-
-/*   FEATURED PROJECTS */
 
 /* FEATURED PROJECTS */
 
@@ -809,9 +806,7 @@
   }
 }
 
-/* ========================================
-   RESPONSIVE DESIGN
-======================================== */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 950px) {
   .home-hero {
@@ -1039,8 +1034,6 @@
     font-size: 34px;
   }
 }
-
-/* /// */
 
 /* HERO CV BUTTON */
 

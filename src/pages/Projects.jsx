@@ -10,7 +10,7 @@ const projects = [
     description:
       "A practice cafe website built with HTML, CSS and JavaScript, focusing on responsive design, website structure and SEO implementation.",
     tools: ["HTML", "CSS", "JavaScript", "Google Search Console"],
-    image: "/projects/sukoon-cafe.png",
+    image: "sukoonCafe.png",
     imageAlt: "Sukoon Cafe website homepage screenshot",
     link: "https://sukkon-cafe.netlify.app/",
     linkText: "VISIT LIVE WEBSITE",
@@ -24,11 +24,26 @@ const projects = [
     description:
       "A boutique brand and website practice project exploring visual identity, thoughtful presentation and a digital presence for a fashion business.",
     tools: ["Branding", "WordPress Practice", "Web Design"],
-    image: "/projects/preety-boutique.png",
+    image: "preetyBoutique.png",
     imageAlt: "Preety Boutique website homepage screenshot",
     link: "",
     linkText: "",
     className: "preety-project",
+  },
+
+  {
+    number: "03",
+    category: "WEB DEVELOPMENT",
+    title: "BookHaven",
+    subtitle: "A little corner for every book lover.",
+    description:
+      "A personal book-themed website created while exploring HTML and CSS. This project helped me understand website structure, styling and basic frontend design.",
+    tools: ["HTML", "CSS"],
+    image: "bookHaven.png",
+    imageAlt: "BookHaven website homepage screenshot",
+    link: " https://github.com/kriitiiikaaa/bookHaven",
+    linkText: "VIEW ON GITHUB",
+    className: "bookhaven-project",
   },
 ];
 
@@ -91,7 +106,10 @@ function Projects() {
               <div className="project-info">
                 <div className="project-info-top">
                   <span className="project-category">{project.category}</span>
-                  <span className="project-index">0{index + 1} / 02</span>
+                  <span className="project-index">
+                    {project.number} /{" "}
+                    {String(projects.length).padStart(2, "0")}
+                  </span>
                 </div>
 
                 <h2>{project.title}</h2>

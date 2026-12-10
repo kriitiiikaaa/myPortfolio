@@ -4,7 +4,7 @@ import "../styles/Home.css";
 function Home() {
   return (
     <>
-      {/* HERO SECTION — ORIGINAL DESIGN PRESERVED */}
+      {/* HERO SECTION  */}
       <section className="home-hero">
         <div className="hero-layout">
           <div className="hero-intro">
@@ -24,7 +24,7 @@ function Home() {
 
             <p className="hero-description">
               I'm a Computer Science student exploring technology, web
-              development and digital marketing — learning, experimenting and
+              development and digital marketing learning, experimenting and
               turning ideas into something meaningful.
             </p>
 
@@ -38,8 +38,8 @@ function Home() {
               </Link>
 
               <a
-                href="/cv/Prerana-CV.pdf"
-                download="Prerana-CV.pdf"
+                href="public/Resume.pdf"
+                download="Resume.pdf"
                 className="cv-button"
               >
                 DOWNLOAD CV <span>↓</span>
@@ -51,7 +51,7 @@ function Home() {
               <span className="social-caption">LET'S CONNECT</span>
 
               <a
-                href="https://www.linkedin.com/in/your-username/"
+                href="https://www.linkedin.com/in/kritika-chaudhary-007531398/"
                 target="_blank"
                 rel="noreferrer"
                 className="hero-social-link"
@@ -67,7 +67,7 @@ function Home() {
               </a>
 
               <a
-                href="https://github.com/your-username"
+                href="https://github.com/kriitiiikaaa"
                 target="_blank"
                 rel="noreferrer"
                 className="hero-social-link"
@@ -83,19 +83,22 @@ function Home() {
               </a>
             </div>
 
-            <div className="hero-bottom-note">
+            {/* <div className="hero-bottom-note">
               <span className="location-dot"></span>
               BASED IN NEPAL
               <span className="note-divider">·</span>
               ALWAYS LEARNING
-            </div>
+            </div> */}
           </div>
 
           <div className="hero-visual">
             <div className="hero-blob"></div>
 
             <div className="hero-image-wrap">
-              <img src="/demopic.avif" alt="A visual introduction to Prerana" />
+              <img
+                src="portfolioPortrait.jpeg"
+                alt="A visual introduction to Kritika"
+              />
             </div>
 
             <div className="hero-photo-note">
@@ -115,10 +118,7 @@ function Home() {
           </div>
         </div>
 
-        <div className="hero-scroll">
-          <span></span>
-          SCROLL TO EXPLORE
-        </div>
+        <div className="hero-scroll">SCROLL TO EXPLORE MORE ABOUT ME ↓</div>
       </section>
 
       {/* ABOUT PREVIEW */}
@@ -193,10 +193,7 @@ function Home() {
               className="project-image-link"
             >
               <div className="project-image-frame">
-                <img
-                  src="/projects/sukoon-cafe.png"
-                  alt="Sukoon Cafe website"
-                />
+                <img src="sukoonCafe.png" alt="Sukoon Cafe website" />
                 <span className="project-open">↗</span>
               </div>
             </a>
@@ -214,10 +211,7 @@ function Home() {
           <article className="home-project-card">
             <Link to="/projects" className="project-image-link">
               <div className="project-image-frame">
-                <img
-                  src="/projects/preety-boutique.png"
-                  alt="Preety Boutique website"
-                />
+                <img src="preetyBoutique.png" alt="Preety Boutique website" />
                 <span className="project-open">↗</span>
               </div>
             </Link>
@@ -229,6 +223,24 @@ function Home() {
                 <p>Boutique branding and website practice.</p>
               </div>
               <span className="project-number">02</span>
+            </div>
+          </article>
+
+          <article className="home-project-card">
+            <Link to="/projects" className="project-image-link">
+              <div className="project-image-frame">
+                <img src="bookHaven.png" alt="BookHaven website" />
+                <span className="project-open">↗</span>
+              </div>
+            </Link>
+
+            <div className="project-details">
+              <div>
+                <span className="project-index">03 / WEBSITE</span>
+                <h3>BookHaven</h3>
+                <p>Library and website practice.</p>
+              </div>
+              <span className="project-number">03</span>
             </div>
           </article>
 
