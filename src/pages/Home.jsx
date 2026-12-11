@@ -83,12 +83,7 @@ function Home() {
               </a>
             </div>
 
-            {/* <div className="hero-bottom-note">
-              <span className="location-dot"></span>
-              BASED IN NEPAL
-              <span className="note-divider">·</span>
-              ALWAYS LEARNING
-            </div> */}
+            
           </div>
 
           <div className="hero-visual">
@@ -291,7 +286,9 @@ function Home() {
               <span className="focus-label">PLAN & CREATE</span>
               <h3>Digital Marketing</h3>
               <p>
-                Learning about audiences, content strategies and digital growth.
+                Crafting data-driven audience personas, content strategies, and
+                multi channel digital growth blueprints to enhance online
+                presence and engagement.
               </p>
             </div>
 
@@ -310,8 +307,8 @@ function Home() {
               <span className="focus-label">RESEARCH & DISCOVER</span>
               <h3>SEO</h3>
               <p>
-                Exploring keyword research, website optimization and organic
-                search visibility.
+                Executing strategic keyword research, website optimization and
+                organic search visibility.
               </p>
             </div>
 

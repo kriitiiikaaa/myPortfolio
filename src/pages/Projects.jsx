@@ -54,11 +54,15 @@ function Projects() {
         {/* PAGE INTRO */}
         <header className="projects-page-heading">
           <span className="eyebrow">A COLLECTION OF MY WORK</span>
+          <span className="projects-heading-star star-left">✳</span>
 
-          <h1>
+          {/* <h1>
             Ideas into
             <br />
             <em>experiences.</em>
+          </h1> */}
+          <h1>
+            Ideas into <em>experiences.</em>
           </h1>
 
           <div className="projects-intro-bottom">
@@ -67,7 +71,7 @@ function Projects() {
               reflecting what I've been learning, creating and exploring.
             </p>
 
-            <span className="projects-heading-star">✳</span>
+            <span className="projects-heading-star star-right">✳</span>
           </div>
         </header>
 

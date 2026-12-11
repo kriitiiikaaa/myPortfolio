@@ -40,8 +40,9 @@ function About() {
             </h2>
 
             <p>
-              I'm Prerana, a Computer Science student who enjoys exploring the
-              connection between technology, creativity and the digital world.
+              I'm Kritika Chaudhary, a Computer Science student who enjoys
+              exploring the connection between technology, creativity and the
+              digital world.
             </p>
 
             <p>

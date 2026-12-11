@@ -13,13 +13,17 @@
 /* PAGE INTRO */
 
 .projects-page-heading {
-  max-width: 760px;
-  margin-bottom: 85px;
+  /* max-width: 760px;
+  margin-bottom: 85px; */
+  /* max-width: 760px; */
+  position: relative;
+  margin-top: -30px;
+  text-align: center;
 }
 
 .projects-page-heading .eyebrow {
   color: var(--lavender-dark);
-  font-size: 10px;
+  font-size: 15px;
   font-weight: 600;
   letter-spacing: 2.5px;
 }
@@ -39,24 +43,44 @@
 }
 
 .projects-intro-bottom {
-  display: flex;
+  /* display: flex;
   align-items: center;
   justify-content: space-between;
   max-width: 650px;
+  margin-top: 22px; */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin-top: 22px;
+  text-align: center;
 }
 
 .projects-intro-bottom p {
-  max-width: 520px;
+  max-width: 850px;
+  margin: 0 auto;
   color: var(--muted);
   font-size: 16px;
   line-height: 1.8;
+  text-align: center;
 }
 
 .projects-heading-star {
+  position: absolute;
+  right: 0;
   color: var(--sage-dark);
   font-size: 35px;
   animation: projectsStarRotate 14s linear infinite;
+}
+
+.star-left {
+  left: -50%;
+  top: 5px;
+}
+
+.star-right {
+  right: 5%;
+  top: -10px;
 }
 
 /* SECTION HEADING */

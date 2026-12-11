@@ -5,21 +5,6 @@ function Contact() {
   return (
     <section className="contact-page">
       {/* FLOATING SOCIAL ICONS */}
-      <div className="contact-floating-icons">
-        <a
-          href="https://www.linkedin.com"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="LinkedIn"
-        ></a>
-
-        <a
-          href="https://github.com"
-          target="_blank"
-          rel="noreferrer"
-          aria-label="GitHub"
-        ></a>
-      </div>
 
       <div className="contact-container">
         <div className="contact-heading">
@@ -55,7 +40,7 @@ function Contact() {
               feel free to reach out.
             </p>
 
-            <a href="mailto:example@gmail.com" className="gold-button">
+            <a href="mailto:kriitiicreates@gmail.com" className="gold-button">
               SEND ME AN EMAIL ↗
             </a>
           </div>
@@ -63,13 +48,15 @@ function Contact() {
           <div className="contact-details">
             <div className="contact-detail">
               <span>EMAIL</span>
-              <a href="mailto:example@gmail.com">example@gmail.com</a>
+              <a href="mailto:kriitiicreates@gmail.com">
+                kriitiicreates@gmail.com
+              </a>
             </div>
 
             <div className="contact-detail">
               <span>LINKEDIN</span>
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/in/kritika-chaudhary-007531398/"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -79,14 +66,18 @@ function Contact() {
 
             <div className="contact-detail">
               <span>GITHUB</span>
-              <a href="https://github.com" target="_blank" rel="noreferrer">
+              <a
+                href="https://github.com/kriitiiikaaa"
+                target="_blank"
+                rel="noreferrer"
+              >
                 Explore my repositories ↗
               </a>
             </div>
 
             <div className="contact-detail">
               <span>LOCATION</span>
-              <p>Nepal</p>
+              <p>BIRATNAGAR,Nepal</p>
             </div>
           </div>
         </div>
